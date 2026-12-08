@@ -52,7 +52,7 @@ export function useCharacters() {
 			}
 		}
 
-		load();
+		void load();
 		return () => controller.abort();
 	}, [attempt]);
 
